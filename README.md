@@ -4,4 +4,4 @@ Completed implementation of the eight functions in the [course template](https:/
 
 The 25 supplied chessboard photos are in `data/boards/`. The board has 7×7 inner corners. `results/` contains reproduced calibration and stereo outputs; run `analyze_results.py` to regenerate them.
 
-The physical checker square size has not been supplied. All values labeled “m” from the user's photos use a **provisional 0.03 m square**, so they must be recalculated before reporting real world distances. The synthetic stereo cases have known scale and are unaffected.
+The user chose **0.03 m per square** for these calculations; that length has not been checked with a ruler. Distances from the user's photos are valid in metres only if the physical square is 30 mm. The synthetic stereo cases have known scale and are unaffected.
